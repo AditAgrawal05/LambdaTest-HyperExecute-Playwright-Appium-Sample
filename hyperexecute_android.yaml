@@ -24,7 +24,7 @@ framework:
 
 testDiscovery:
   command: cat pw_androidtests.txt
-  mode: static
+  mode: remote
   type: raw
 
 testRunnerCommand: npm run test-android --verbose
