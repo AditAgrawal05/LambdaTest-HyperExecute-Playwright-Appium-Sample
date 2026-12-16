@@ -1,5 +1,5 @@
 version: "0.2"
-runson: android
+runson: linux
 
 autosplit: true
 concurrency: 2
@@ -16,12 +16,12 @@ cacheKey: '{{ checksum "package-lock.json" }}'
 cacheDirectories:
   - node_modules
 
-framework:
-  name: appium
-  args:
-    playwrightRD : true
-    region: us
-
+# framework:
+#   name: appium
+#   args:
+#     playwrightRD : true
+#     region: us
+appium: true
 testDiscovery:
   command: cat pw_androidtests.txt
   mode: remote
